@@ -19,3 +19,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# Local agent skills (links into .venv)
+.agents/
+.claude/
